@@ -2,6 +2,12 @@
   "buildCommand": "npm run build:proto",
   "outputDirectory": "dist/fvdr-prototypes/browser",
   "framework": null,
+  "build": {
+    "env": {
+      "POSTHOG_KEY": "phc_sdvuPjhaUQk9gVYrZ2mbpHbSfxQEqxSHwd77qvNrNRPj",
+      "POSTHOG_HOST": "https://eu.i.posthog.com"
+    }
+  },
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],
